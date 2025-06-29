@@ -2,7 +2,7 @@
 
 # dependencies
 /node_modules
-/bor3i
+
 # next.js
 /.next/
 /out/
