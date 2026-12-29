@@ -1,3 +1,5 @@
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   eslint: {
@@ -17,8 +19,14 @@ const nextConfig = {
         protocol: "https",
         hostname: "xhmkehdmblzdtldnexqge.supabase.co",
       },
+      {
+        protocol: "https",
+        hostname: "xuggpqrgjwjgmslyjjqg.supabase.co",
+      },
     ],
   },
 }
 
 export default nextConfig
+
+initOpenNextCloudflareForDev();
